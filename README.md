@@ -11,16 +11,6 @@ Aplikasi Perpustakaan Mini dikembangkan menggunakan **Jetpack Compose**, **ViewM
 
 ---
 
-## Rubrik Penilaian & Ringkasan Fitur
-
-| Komponen | Poin | Status | Deskripsi |
-| :--- | :---: | :---: | :--- |
-| **T1 — Data Sendiri, Dua Layar, Argumen Navigasi, Tombol Kembali** | 30 | ✅ | Data class `Book`, 2 layar (`BookListScreen` & `BookDetailScreen`), argumen navigasi `bookId`, dan tombol `← Kembali`. |
-| **T2 — Suspend, Indikator Loading, Daftar Terisi** | 30 | ✅ | Fungsi `suspend getBooks()` dengan `delay(1000L)`, `CircularProgressIndicator()`, dan daftar terisi 5 buku buatan sendiri. |
-| **T3 — Repository Dipakai, ViewModel Bersih, Sumber Data Bisa Ditukar** | 30 | ✅ | Memisahkan data ke `BookRepository`, ViewModel bersih tanpa logika async langsung di UI. |
-| **Bonus — Tombol "Muat Ulang"** | +10 | ✅ | Tombol "Muat Ulang" pada `BookListScreen` yang memicu pemuatan ulang data melalui `viewModel.loadBooks()`. |
-| **README + 3 Screenshot Lengkap** | 10 | ✅ | `README.md` lengkap dengan dokumentasi & 3 screenshot UI. |
-| **Total** | **100 + 10** | **Lengkap** | |
 
 ---
 
