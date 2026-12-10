@@ -28,7 +28,7 @@ Aplikasi Perpustakaan Mini dikembangkan menggunakan **Jetpack Compose**, **ViewM
 
 | State Loading (T2) | Daftar Buku (T1 & Bonus) | Detail Buku (T1) |
 | :---: | :---: | :---: |
-| <img width="198" height="442" alt="State Loading" src="https://github.com/user-attachments/assets/1fb36afb-0cb3-4b39-b69b-d9c0317ba2b8" /> | <img width="200" height="434" alt="Daftar Buku" src="https://github.com/user-attachments/assets/f3cdf565-489a-40f0-a59a-15ed5bf1e426" /> | <img width="203" height="412" alt="Detail Buku" src="https://github.com/user-attachments/assets/2dcb39f9-9d30-4e99-85c2-f2601f219498" /> |
+| <img src="https://github.com/user-attachments/assets/1fb36afb-0cb3-4b39-b69b-d9c0317ba2b8" width="200" alt="State Loading" /> | <img src="https://github.com/user-attachments/assets/f3cdf565-489a-40f0-a59a-15ed5bf1e426" width="200" alt="Daftar Buku" /> | <img src="https://github.com/user-attachments/assets/2dcb39f9-9d30-4e99-85c2-f2601f219498" width="200" alt="Detail Buku" /> |
 
 ---
 
